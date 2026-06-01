@@ -1,66 +1,130 @@
-# Hi there 👋, I'm Kishu Kumar  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header" width="100%" alt="Header" />
 
-<img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="250" align="right" alt="Coder GIF">  
+<div align="center">
 
-🚀 **Motivated Computer Science Engineering Student (B.Tech CSE @ Galgotias University, CGPA: 9)**  
-💻 **Backend Developer | Java | Spring Boot | MySQL | AWS Cloud**  
-🔍 Passionate about problem-solving, scalable applications, and impactful projects.  
+# 👋 Hello, I'm Kishu Kumar
 
----
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Java+Developer;Full+Stack+Developer;DSA+Enthusiast;Problem+Solver;Tech+Explorer" alt="Typing SVG" />
+</p>
 
-## 🔧 Technical Skills  
-- **Languages:** Java, Python  
-- **Frameworks:** Spring Framework, Spring Boot  
-- **Databases:** MySQL, MongoDB  
-- **Cloud & Tools:** AWS Cloud, Postman  
-- **Libraries:** Pandas, Matplotlib  
-- **Operating Systems:** Windows, Linux, MacOS  
+### 🚀 Passionate about Software Development and Problem Solving
 
----
+✨ Java Developer | 💻 Full Stack Learner | 📚 DSA Enthusiast | 🌐 Tech Explorer
 
-## 🚀 Projects  
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kishukumar091&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
+</p>
 
-### 🌐 [Career Path Finder](https://careerpath-finder.netlify.app/)  
-*Spring Boot | MySQL | HTML | CSS | JavaScript*  
-- Developed a **full-stack career guidance application** to help users explore career paths based on skills and interests.  
-- Built a **robust backend** with Spring Boot & MySQL for recommendation logic and data management.  
-
-### 🏏 [IPL Wins Predictor](https://ipl-win-pridiction.onrender.com/)  
-*Python | Pandas | Matplotlib | Streamlit*  
-- Created a **Machine Learning model** for win probability prediction using historical IPL data.  
-- Designed an **interactive Streamlit interface** to calculate outcomes based on runs, overs, wickets, and venue.  
+</div>
 
 ---
 
-## 🎓 Education  
-- **B.Tech CSE** – Galgotias University (2023–2027) | **CGPA: 9**  
-- **Class XII (2022):** HPS College, Bihar Board – 81.6%  
-- **Class X (2020):** RTJS High School, Bihar Board – 81%  
+## 🚀 About Me
+
+- 🎓 Computer Science Student
+- 💻 Skilled in Java, Data Structures & Algorithms
+- 🌱 Currently learning Full Stack Development
+- 🔥 Solved numerous DSA problems on LeetCode
+- 🚀 Building real-world projects using Java, Spring Boot, React, and MySQL
+- 🎯 Goal: Become a Software Development Engineer (SDE)
 
 ---
 
-## 🏅 Training & Certifications  
-- **AWS Academy Cloud Foundations** – AWS  
-- **Software Engineering Job Simulation** – JPMorgan Chase & Co (Forage)  
-- **AI-ML Virtual Internship** – Google for Developers, AICTE & EduSkills  
-- **Data Analysis Project** – GUVI | HCL  
-- **Design Thinking** – NPTEL Elite Certification  
-- **Problem Solving:** Solved **350+ DSA problems** on LeetCode & GeeksforGeeks (Java)  
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kishukumar091&theme=highcontrast" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=kishukumar091&show_icons=true&theme=highcontrast" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishukumar091&layout=compact&theme=highcontrast" />
+
+</div>
 
 ---
 
-## 📊 GitHub Stats  
+## 🛠️ Tech Stack
 
-![Kishu's GitHub stats](https://github-readme-stats.vercel.app/api?username=kishukumar091&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kishukumar091&layout=compact&theme=radical)  
+<div align="center">
+
+| Frontend | Backend | Database | Languages |
+|-----------|-----------|-----------|-----------|
+| HTML | Spring Boot | MySQL | Java |
+| CSS | REST APIs | Firebase | JavaScript |
+| Bootstrap | Java | MongoDB | Python |
+| React | Node.js | | C++ |
+
+</div>
 
 ---
 
-## 🌐 Connect With Me  
-- **GitHub:** [github.com/kishukumar091](https://github.com/kishukumar091)  
-- **LinkedIn:** [linkedin.com/in/kishukumar091](https://www.linkedin.com/in/kishukumar091)  
-- **Email:** kishukumar0408@gmail.com  
+## 🚀 Featured Projects
+
+### 🐍 Snake Game
+🔗 https://github.com/kishukumar091/Snake-Game
+
+Java-based Snake Game with interactive gameplay and score tracking.
+
+### 🏦 Banking Management System
+🔗 https://github.com/kishukumar091/BankingManagementSystem
+
+Banking application built using Java and JDBC for account management operations.
+
+### 🌐 Full Stack Projects
+Building modern web applications using Spring Boot, React, and MySQL.
 
 ---
 
-⭐️ *“Code. Learn. Build. Repeat.”*  
+## 📈 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+
+<a href="https://github.com/kishukumar091">
+<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 📫 Connect With Me
+
+<div align="center">
+
+<a href="mailto:your-email@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/kishukumar091">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ "Code, Learn, Build, Repeat."
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%" alt="Footer" />
