@@ -1,179 +1,267 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=130&section=header&text=Kishu%20Kumar&fontSize=40&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=140&section=header&text=Kishu%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%" alt="Header"/>
 
 <div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=550&lines=Backend+Developer+%F0%9F%9A%80;Java+%26+Spring+Boot+Engineer+%E2%98%95;DSA+Problem+Solver+%F0%9F%A7%A0;600%2B+Problems+Solved+%F0%9F%8F%86;AWS+Certified+%E2%98%81%EF%B8%8F;Building+Real-World+Solutions+%F0%9F%92%BB" alt="Typing SVG" />
+# Backend Developer | Java & Spring Boot Enthusiast
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Backend+Developer+🚀;Java+%26+Spring+Boot+Engineer+☕;600%2B+DSA+Problems+Solved+🏆;AWS+Academy+Cloud+Foundations+☁️;Building+Scalable+REST+APIs+💻" alt="Typing SVG"/>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=kishukumar091&color=7c3aed&style=flat-square&label=Profile+Views"/>
+  <img src="https://img.shields.io/badge/CGPA-8.7%2F10-7c3aed?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Open%20to-Internships-22c55e?style=flat-square"/>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kishukumar091&color=7c3aed&style=flat-square&label=Profile+Views" alt="Profile views" />
-  <img src="https://img.shields.io/badge/CGPA-8.86%2F10-7c3aed?style=flat-square" alt="CGPA" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Internships-22c55e?style=flat-square" alt="Status" />
+<p>
+  <a href="https://drive.google.com/file/d/1TIzlmyKJA5NS1ktrkbFZVx_mH2Zw8eWs/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-PDF-7C3AED?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+  </a>
+  <a href="https://github.com/kishukumar091">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/kishukumar091/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/kishukumar091/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
 </p>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+# About Me
 
 ```java
 public class KishuKumar {
 
-    String name       = "Kishu Kumar";
-    String location   = "Greater Noida, India";
-    String university = "Galgotias University (B.Tech CSE, 2023–2027)";
-    double cgpa       = 8.86;
+    String role = "Backend Developer";
+    String education = "B.Tech CSE @ Galgotias University (2023–2027)";
+    double cgpa = 8.7;
 
-    String[] focus    = { "Backend Development", "DSA", "System Design" };
-    String[] learning = { "Full Stack Development", "Cloud Architecture" };
-    String goal       = "Software Development Engineer (SDE)";
+    String[] skills = {
+        "Java",
+        "Spring Boot",
+        "MySQL",
+        "REST APIs",
+        "AWS",
+        "DSA"
+    };
 
-    int dsa_problems_solved = 600; // LeetCode + GeeksforGeeks
+    String goal = "Software Development Engineer (SDE)";
 
-    String fun_fact() {
+    String funFact() {
         return "I debug more than I sleep ☕";
     }
 }
 ```
 
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend & Frameworks**
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Databases & Cloud**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-**ML / Data**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
+I enjoy building scalable backend applications using **Java, Spring Boot, MySQL**, and **REST APIs**. I'm passionate about **Data Structures & Algorithms**, backend engineering, and learning modern cloud technologies.
 
 ---
 
-## 🚀 Featured Projects
+# Current Focus
 
-### 🏏 WinsPredictor — IPL Win Probability Model
-> Python · Pandas · Matplotlib · Seaborn · Streamlit
-
-- Built a machine learning model (logistic regression + random forest) for live IPL win probability prediction
-- Interactive dashboard accepting score, overs, wickets & venue as inputs
-- Visualized toss-decision vs match-result correlations through rich charts
-
-🔗 [Live Link](#)
+- Building production-ready Spring Boot REST APIs
+- Practicing System Design
+- Solving LeetCode daily (**600+ problems**)
+- Learning AWS and Full Stack Development
 
 ---
 
-### 🎓 Career Path Finder — Full Stack Career Guidance App
-> Spring Boot · Spring Framework · MySQL · HTML · CSS · JavaScript
+# Tech Stack
 
-- Full-stack web application helping users discover careers aligned to their skills & interests
-- RESTful APIs powering recommendation logic with Spring Boot & MySQL backend
-- Implemented global exception handling + input validation for production-grade stability
+### Languages
 
-🔗 [Live Link](#)
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+### Backend
+
+<p>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white"/>
+</p>
+
+### Database & Cloud
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/AWS_Academy-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</p>
+
+### ML & Data
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
+
+### Tools
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+</p>
 
 ---
 
-### 🐍 Snake Game
-> Java · OOP
+# Featured Projects
 
-- Interactive Java-based Snake Game with real-time gameplay and score tracking
+## Career Path Finder
 
-🔗 [GitHub](https://github.com/kishukumar091/Snake-Game)
+**Spring Boot • MySQL • JavaScript**
 
----
+A full-stack career guidance platform that recommends suitable career paths based on users' interests and skills.
 
-### 🏦 Banking Management System
-> Java · JDBC
+### Features
 
-- Core banking application for account management operations using Java and JDBC
+- RESTful APIs with Spring Boot
+- MySQL-powered recommendation system
+- Input validation and global exception handling
+- Responsive user interface
 
-🔗 [GitHub](https://github.com/kishukumar091/BankingManagementSystem)
-
----
-
-## 💼 Experience
-
-**🤖 AI-ML Virtual Internship** — *EduSkills | Supported by Google* `Aug 2025 – Sep 2025`
-- Optimized supervised & unsupervised ML models on 3+ real-world datasets
-- Achieved **15% improvement in accuracy** via preprocessing & hyperparameter tuning
+**Live:** https://careerpath-finder.netlify.app/
 
 ---
 
-## 🏅 Certifications
+## WinsPredictor
+
+**Python • Pandas • Matplotlib • Streamlit**
+
+IPL win probability prediction system using machine learning.
+
+### Highlights
+
+- Logistic Regression and Random Forest models
+- Live match probability prediction
+- Interactive Streamlit dashboard
+- Data visualization for match insights
+
+---
+
+## Banking Management System
+
+**Java • JDBC • MySQL**
+
+Core banking application supporting essential account management operations.
+
+- Account creation
+- Deposit & withdrawal
+- Balance inquiry
+- JDBC-based database integration
+
+**Repository:** https://github.com/kishukumar091/BankingManagementSystem
+
+---
+
+## Snake Game
+
+**Java • OOP**
+
+Classic Snake Game built using Java Object-Oriented Programming.
+
+- Real-time gameplay
+- Score tracking
+- Smooth keyboard controls
+
+**Repository:** https://github.com/kishukumar091/Snake-Game
+
+---
+
+# Experience
+
+## AI-ML Virtual Internship
+
+**EduSkills | Supported by Google**
+
+**Aug 2025 – Sep 2025**
+
+- Worked on supervised and unsupervised machine learning projects.
+- Improved model performance through preprocessing and hyperparameter tuning.
+- Gained hands-on experience with real-world datasets.
+
+---
+
+# Certifications
 
 | Certification | Issuer |
-|---|---|
-| ☁️ AWS Academy Cloud Foundations | Amazon Web Services |
-| 🤖 AI-ML Virtual Internship | Google for Developers (EduSkills & AICTE) |
-| 📊 Data Analysis Project | GUVI · HCL |
+|---------------|--------|
+| AWS Academy Cloud Foundations | Amazon Web Services |
+| AI-ML Virtual Internship | Google for Developers (EduSkills & AICTE) |
+| Data Analysis Project | GUVI · HCL |
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kishukumar091&theme=tokyonight&hide_border=true" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=kishukumar091&show_icons=true&theme=tokyonight&hide_border=true" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishukumar091&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-## 🏆 Achievements
-
-- 🔥 **600+** DSA problems solved on LeetCode & GeeksforGeeks
-- 🎓 **8.86 CGPA** maintained consistently across 3 years of engineering
-
----
-
-## 📫 Connect With Me
+# GitHub Analytics
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kishukumar091)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kishukumar0408@gmail.com)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kishukumar091&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=kishukumar091&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishukumar091&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
+# Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kishukumar091&theme=tokyo-night&hide_border=true"/>
+</p>
+
+---
+
+# Achievements
+
+- 🏆 Solved **600+ DSA problems** across LeetCode and GeeksforGeeks.
+- 🎓 Maintained **8.7 CGPA** throughout engineering.
+- ☁️ Earned **AWS Academy Cloud Foundations** certification.
+- 💻 Built multiple Java and Spring Boot projects with REST APIs and MySQL integration.
+
+---
+
+# Connect With Me
+
 <div align="center">
 
-### ✨ *"Code, Learn, Build, Repeat."*
+<a href="https://www.linkedin.com/in/kishukumar091/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/kishukumar091">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/kishukumar091/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="mailto:kishukumar0408@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" alt="Footer" />
+---
+
+<div align="center">
+
+## ⭐ Code • Learn • Build • Repeat ⭐
+
+*"First, solve the problem. Then, write the code."*
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=110&section=footer" width="100%" alt="Footer"/>
